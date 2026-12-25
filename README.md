@@ -1,5 +1,9 @@
 # Ali Khan
 
+**[Explore my portfolio: a 3D city built from my real projects →](https://alikhan-1301.github.io/world/)**
+
+[![A miniature 3D city with Ali Khan's name behind it](https://alikhan-1301.github.io/world/preview.jpg)](https://alikhan-1301.github.io/world/)
+
 Analyst based in Dubai. I'm finishing an MBA in AI & Business Analytics at Middlesex University Dubai, after a B.Tech in Computer Science & Data Science from NIIT University.
 
 Before the MBA I spent about three years at a HealthTech SaaS company, working across business development, market research, financial modelling and client-facing analytics. My team finished in the top 1% of the Hult Prize, out of entries from 127 countries.
