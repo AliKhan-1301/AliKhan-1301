@@ -1,8 +1,8 @@
 # Ali Khan
 
-**[Explore my portfolio: a 3D city built from my real projects →](https://alikhan-1301.github.io/world/)**
+**[Explore my portfolio: a 3D city built from my real projects →](https://alikhan-1301.github.io/)**
 
-[![A miniature 3D city with Ali Khan's name behind it](https://alikhan-1301.github.io/world/preview.jpg)](https://alikhan-1301.github.io/world/)
+[![A miniature 3D city with Ali Khan's name behind it](https://alikhan-1301.github.io/world/preview.jpg)](https://alikhan-1301.github.io/)
 
 Analyst based in Dubai. I'm finishing an MBA in AI & Business Analytics at Middlesex University Dubai, after a B.Tech in Computer Science & Data Science from NIIT University.
 
@@ -23,7 +23,7 @@ Analyst roles in Dubai: business analysis, strategy and operations, BI, and cons
 
 ## Projects
 
-Every project starts with a business question. Live dashboards and the full write-ups are on my site: [alikhan-1301.github.io](https://alikhan-1301.github.io).
+Every project starts with a business question. Live dashboards and the full write-ups are on my [projects page](https://alikhan-1301.github.io/projects/).
 
 **UAE markets and finance**
 
